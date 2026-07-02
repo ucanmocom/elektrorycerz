@@ -1,0 +1,369 @@
+<!DOCTYPE html><html class="dark" lang="pl" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ELEKTRYCERZ | Profesjonalne Usługi Elektryczne Kraków</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Hanken+Grotesk:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Syne:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#131313",
+                    "inverse-on-surface": "#313030",
+                    "surface-container": "#201f1f",
+                    "surface-container-low": "#1c1b1b",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "background": "#131313",
+                    "on-surface-variant": "#d0c6ab",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-tertiary": "#2f3131",
+                    "electric-yellow": "#FFD700",
+                    "surface-bright": "#393939",
+                    "inverse-primary": "#705d00",
+                    "surface-variant": "#353534",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-tertiary-container": "#5e5f5f",
+                    "surface": "#131313",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-secondary": "#313030",
+                    "primary-fixed-dim": "#e9c400",
+                    "secondary": "#c8c6c5",
+                    "surface-tint": "#e9c400",
+                    "on-error": "#690005",
+                    "primary-fixed": "#ffe16d",
+                    "on-primary-fixed-variant": "#544600",
+                    "on-surface": "#e5e2e1",
+                    "surface-container-highest": "#353534",
+                    "primary-container": "#ffd700",
+                    "error-container": "#93000a",
+                    "primary": "#fff6df",
+                    "graphite-border": "#2E2E2E",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-background": "#e5e2e1",
+                    "outline": "#999077",
+                    "outline-variant": "#4d4732",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "error": "#ffb4ab",
+                    "on-primary": "#3a3000",
+                    "inverse-surface": "#e5e2e1",
+                    "tertiary-container": "#dadada",
+                    "tertiary": "#f6f6f6",
+                    "secondary-container": "#474746",
+                    "safety-orange": "#FF8C00",
+                    "on-primary-fixed": "#221b00",
+                    "on-primary-container": "#705e00",
+                    "deep-charcoal": "#1A1A1A",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-high": "#2a2a2a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "max-width": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-lg": ["Syne"],
+                    "body-sm": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Syne"],
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-xl": ["Syne"]
+            },
+            "fontSize": {
+                    "body-md": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-sm": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "label-caps": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const root = document.documentElement;
+            if (savedTheme === 'light') {
+                root.classList.remove('dark');
+                root.classList.add('light');
+            } else {
+                root.classList.remove('light');
+                root.classList.add('dark');
+            }
+        })();
+    </script>
+<style>
+        .blueprint-grid {
+            background-image: linear-gradient(to right, #2E2E2E 1px, transparent 1px),
+                              linear-gradient(to bottom, #2E2E2E 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        
+        .electric-glow:hover {
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+        }
+
+        .flicker-hover:hover {
+            animation: flicker 0.2s infinite alternate;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 0.9; }
+            100% { opacity: 1; filter: brightness(1.2); }
+        }
+
+        .grain-texture::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        html.dark .site-logo {
+            filter: brightness(0) invert(1);
+        }
+
+        html.light .bg-background { background-color: #f9f9fa !important; }
+        html.light .text-on-surface { color: #1c1b1b !important; }
+        html.light .text-on-secondary-container { color: #1d1d1d !important; }
+        html.light .text-on-primary-fixed { color: #221b00 !important; }
+        html.light .text-on-primary-container { color: #221b00 !important; }
+        html.light .text-on-surface-variant { color: #49473f !important; }
+        html.light .text-on-surface-variant\/30 { color: rgba(73, 71, 63, 0.3) !important; }
+        html.light .text-on-surface-variant\/50 { color: rgba(73, 71, 63, 0.5) !important; }
+        html.light .bg-surface-dim\/90 { background-color: rgba(218, 218, 219, 0.9) !important; }
+        html.light .bg-surface-container-lowest { background-color: #ffffff !important; }
+        html.light .bg-surface-container { background-color: #eeeeef !important; }
+        html.light .bg-deep-charcoal { background-color: #ffffff !important; }
+        html.light .bg-primary-container { background-color: #ffd700 !important; }
+        html.light .border-graphite-border { border-color: #dadadb !important; }
+        html.light .text-electric-yellow { color: #705d00 !important; }
+        html.light .hover\:text-electric-yellow:hover { color: #705d00 !important; }
+        html.light .hover\:bg-white:hover { background-color: #1c1b1b !important; color: #ffffff !important; }
+        html.light .selection\:text-on-primary-fixed::selection { color: #221b00 !important; }
+        html.light .selection\:bg-electric-yellow::selection { background-color: #ffd700 !important; }
+
+        html.light .blueprint-grid {
+            background-image: linear-gradient(to right, #dadadb 1px, transparent 1px),
+                              linear-gradient(to bottom, #dadadb 1px, transparent 1px);
+        }
+
+        html.light .grain-texture::before {
+            opacity: 0.02;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-electric-yellow selection:text-on-primary-fixed overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-dim/90 backdrop-blur-md border-b border-graphite-border flex justify-between items-center px-margin-mobile h-16">
+<div class="flex items-center gap-2">
+<img src="image.png" alt="ELEKTRYCERZ logo" class="site-logo h-10 w-auto object-contain">
+</div>
+<button id="theme-toggle" type="button" aria-label="Przelacz motyw" class="inline-flex items-center gap-2 border border-graphite-border px-3 py-2 text-on-surface hover:text-electric-yellow transition-colors">
+<span id="theme-icon" class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">light_mode</span>
+</button>
+
+</header>
+<main class="pt-16 grain-texture relative">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex flex-col justify-center px-margin-mobile py-20 overflow-hidden px-4">
+<div class="absolute inset-0 z-0 opacity-20">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="w-full h-full bg-cover bg-center grayscale contrast-125" data-alt="High-contrast close-up of electrical sparks flying from a copper wire in a dark industrial workshop. The scene is illuminated by the intense blue-white light of the arc against deep charcoal shadows. The photography style is sharp, with a heavy grain filter to emphasize professional craftsmanship and raw energy." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDY_burxSyZS3WuKrbHHGZbPgJIYOhld1LsglUqPEEBR5uJpQ4VRvZakyrT2pPQ7NbA89zyfqe5vzcd3MTjK5Wc0zzMoXTRbRJv2a7IL01bZ2Sy1SPf7nNeJ8tfhOtyJCUaQpbNZJKJQ0AIBGxUhH3Z1EjvZiSJ8w76v2ac9bgBYmT_MkskK3i_ABb-rTfvQ0OsKWloNfr6mKvOUjfUnqF4M6FSn_CvubC7Fq7bpO6Lm1fkJdUI7eVFstwFV_gCnDe8s5a4Y-XHYA')"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="font-label-caps text-label-caps text-electric-yellow mb-4 block">MISTRZOWSKA PRECYZJA</span>
+<h2 class="font-headline-xl text-on-surface mb-6 uppercase leading-tight text-headline-lg-mobile">Wyrywamy domy z elektrycznej ciemnoty</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-10 border-l-2 border-electric-yellow pl-6">
+                    Elektrycerz świadczy rzetelne usługi elektryczne — od instalacji i modernizacji po przeglądy i naprawy. Stawiam na bezpieczeństwo, solidne wykonanie i rozwiązania, które działają latami.
+                </p>
+<a class="inline-flex items-center gap-4 bg-electric-yellow text-on-primary-fixed px-8 py-5 font-label-caps text-label-caps font-bold hover:bg-white transition-all duration-150 active:scale-95 group" href="tel:+48453403204">
+                    ZADZWOŃ TERAZ
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Stats overlay -->
+
+</section>
+<!-- Services Section -->
+<section class="py-24 px-margin-mobile blueprint-grid border-y border-graphite-border">
+<div class="mb-16">
+<h3 class="font-headline-lg text-headline-lg mb-2">ZAKRES DZIAŁAŃ</h3>
+<div class="w-20 h-1 bg-electric-yellow"></div>
+</div>
+<div class="grid gap-6 grid-cols-1">
+<!-- Card 1 -->
+<div class="bg-deep-charcoal border border-graphite-border p-8 relative overflow-hidden group hover:border-electric-yellow transition-colors duration-300 transition-all duration-700 opacity-100 translate-y-0">
+<span class="absolute top-4 right-4 font-label-caps text-[12px] text-on-surface-variant/30">#EK-01</span>
+<span class="material-symbols-outlined text-electric-yellow text-4xl mb-6 block" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<h4 class="font-headline-lg-mobile text-headline-lg-mobile mb-4">Instalacje elektryczne</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Projektowanie i wykonawstwo od podstaw. Solidne przewody, bezpieczne rozdzielnie i estetyczny montaż osprzętu.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-deep-charcoal border border-graphite-border p-8 relative overflow-hidden group hover:border-electric-yellow transition-colors duration-300 transition-all duration-700 opacity-100 translate-y-0">
+<span class="absolute top-4 right-4 font-label-caps text-[12px] text-on-surface-variant/30">#EK-02</span>
+<span class="material-symbols-outlined text-electric-yellow text-4xl mb-6 block" style="font-variation-settings: 'FILL' 1;">rule</span>
+<h4 class="font-headline-lg-mobile text-headline-lg-mobile mb-4">Przeglądy, pomiary i konserwacje</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pomiary okresowe, odbiory budynków i regularna konserwacja systemów dla pełnego bezpieczeństwa Twojej rodziny.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-deep-charcoal border border-graphite-border p-8 relative overflow-hidden group hover:border-electric-yellow transition-colors duration-300 transition-all duration-700 opacity-100 translate-y-0">
+<span class="absolute top-4 right-4 font-label-caps text-[12px] text-on-surface-variant/30">#EK-03</span>
+<span class="material-symbols-outlined text-electric-yellow text-4xl mb-6 block" style="font-variation-settings: 'FILL' 1;">build</span>
+<h4 class="font-headline-lg-mobile text-headline-lg-mobile mb-4">Naprawy i modernizacje</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Szybkie usuwanie awarii oraz modernizacja starych instalacji aluminiowych na nowoczesne standardy miedziane.</p>
+</div>
+</div>
+</section>
+<!-- Testimonial Section -->
+<section class="py-24 px-margin-mobile bg-surface-container-lowest">
+<div class="flex flex-col items-center text-center">
+<div class="flex gap-1 mb-8">
+<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<blockquote class="font-headline-lg-mobile text-headline-lg-mobile mb-8 italic text-on-surface leading-relaxed">
+                    "Pełen profesjonalizm i spokój ducha. Elektrycerz uratował moją instalację w środku nocy. To rzemieślnik z prawdziwego zdarzenia."
+                </blockquote>
+<div class="w-12 h-px bg-graphite-border mb-4"></div>
+<cite class="font-label-caps text-label-caps text-on-surface-variant not-italic">JADWIGA NOWAKOWSKA</cite>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-margin-mobile" id="contact">
+<!-- Contact Info Card -->
+<div class="bg-electric-yellow text-on-primary-fixed p-10 mb-12 relative overflow-hidden group">
+<div class="absolute -right-10 -bottom-10 opacity-10 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h3 class="font-headline-xl text-headline-lg mb-8 uppercase leading-none text-headline-lg-mobile">I cyk, masz prąd w chałupie</h3>
+<div class="space-y-6 relative z-10">
+<a class="flex flex-col" href="tel:+48453403204">
+<span class="font-label-caps text-[12px] opacity-60">TELEFON</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile">+48 453 403 204</span>
+</a>
+<a class="flex flex-col" href="mailto:kontakt@elektrycerz.pl">
+<span class="font-label-caps text-[12px] opacity-60">EMAIL</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile">kontakt@elektrycerz.pl</span>
+</a>
+</div>
+</div>
+<!-- Form -->
+<div class="bg-deep-charcoal border border-graphite-border p-8">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile mb-8 uppercase">Zostaw wiadomość</h3>
+<form class="space-y-6"><div class="group"><label class="font-label-caps text-[12px] text-on-surface-variant mb-2 block group-focus-within:text-electric-yellow transition-colors">Nazwa</label><input class="w-full bg-surface-container border-none border-b-2 border-graphite-border focus:ring-0 focus:border-electric-yellow text-on-surface p-4 transition-all" placeholder="Jan Kowalski" type="text"></div><div class="group"><label class="font-label-caps text-[12px] text-on-surface-variant mb-2 block group-focus-within:text-electric-yellow transition-colors">E-mail</label><input class="w-full bg-surface-container border-none border-b-2 border-graphite-border focus:ring-0 focus:border-electric-yellow text-on-surface p-4 transition-all" placeholder="twoj@email.pl" type="email"></div><div class="group"><label class="font-label-caps text-[12px] text-on-surface-variant mb-2 block group-focus-within:text-electric-yellow transition-colors">Temat</label><input class="w-full bg-surface-container border-none border-b-2 border-graphite-border focus:ring-0 focus:border-electric-yellow text-on-surface p-4 transition-all" placeholder="Np. Wycena instalacji" type="text"></div><div class="group"><label class="font-label-caps text-[12px] text-on-surface-variant mb-2 block group-focus-within:text-electric-yellow transition-colors">Wiadomość</label><textarea class="w-full bg-surface-container border-none border-b-2 border-graphite-border focus:ring-0 focus:border-electric-yellow text-on-surface p-4 transition-all" placeholder="Opisz swoje zlecenie..." rows="4"></textarea></div><button class="w-full bg-on-surface text-background font-label-caps text-label-caps py-5 hover:bg-electric-yellow hover:text-on-primary-fixed transition-colors active:scale-95" type="submit">Prześlij</button></form>
+</div>
+</section>
+<!-- Branding Section -->
+
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin-mobile py-12 flex flex-col items-start gap-8 bg-surface-container-lowest border-t border-graphite-border mb-16">
+<img src="image.png" alt="ELEKTRYCERZ logo" class="site-logo h-12 w-auto object-contain">
+<div class="flex flex-wrap gap-x-8 gap-y-4">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-electric-yellow transition-colors" href="https://www.facebook.com/people/Elektrycerz/61585235335335/">Facebook</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-electric-yellow transition-colors" href="https://www.instagram.com/elektrycerz_official">Instagram</a>
+
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant/50">
+            © 2024 ELEKTRYCERZ KRAKÓW
+        </div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-deep-charcoal border-t border-graphite-border z-50 shadow-[0_-4px_10px_rgba(255,215,0,0.05)]">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_repair_service</span>
+<span class="font-label-caps text-[10px]">Start</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container hover:text-electric-yellow active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined">engineering</span>
+<span class="font-label-caps text-[10px]">Usługi</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container hover:text-electric-yellow active:scale-90 transition-all" href="#contact">
+<span class="material-symbols-outlined">call</span>
+<span class="font-label-caps text-[10px]">Kontakt</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for form inputs
+        document.querySelectorAll('input, select, textarea').forEach(el => {
+            el.addEventListener('focus', () => {
+                el.parentElement.classList.add('scale-[1.02]');
+                el.parentElement.style.transition = 'transform 0.2s ease-out';
+            });
+            el.addEventListener('blur', () => {
+                el.parentElement.classList.remove('scale-[1.02]');
+            });
+        });
+
+        // Simple scroll reveal for cards
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.grid > div').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(card);
+        });
+
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const root = document.documentElement;
+
+        const refreshThemeIcon = () => {
+            if (root.classList.contains('light')) {
+                themeIcon.textContent = 'dark_mode';
+            } else {
+                themeIcon.textContent = 'light_mode';
+            }
+        };
+
+        refreshThemeIcon();
+
+        themeToggle.addEventListener('click', () => {
+            const toLight = root.classList.contains('dark');
+            if (toLight) {
+                root.classList.remove('dark');
+                root.classList.add('light');
+                localStorage.setItem('theme', 'light');
+            } else {
+                root.classList.remove('light');
+                root.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+            refreshThemeIcon();
+        });
+    </script>
+
+
+</body></html>
