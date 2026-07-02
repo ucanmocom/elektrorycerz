@@ -239,18 +239,18 @@
 <!-- Testimonial Section -->
 <section class="py-24 px-margin-mobile bg-surface-container-lowest">
 <div class="flex flex-col items-center text-center">
-<div class="flex gap-1 mb-8">
+<div id="testimonial-stars" class="flex gap-1 mb-8" aria-label="Ocena 5 na 5">
 <span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
 <span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
 <span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
 <span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
 <span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: 'FILL' 1;">star</span>
 </div>
-<blockquote class="font-headline-lg-mobile text-headline-lg-mobile mb-8 italic text-on-surface leading-relaxed">
+<blockquote id="testimonial-quote" class="font-headline-lg-mobile text-headline-lg-mobile mb-8 italic text-on-surface leading-relaxed transition-all duration-500">
                     "Pełen profesjonalizm i spokój ducha. Elektrycerz uratował moją instalację w środku nocy. To rzemieślnik z prawdziwego zdarzenia."
                 </blockquote>
 <div class="w-12 h-px bg-graphite-border mb-4"></div>
-<cite class="font-label-caps text-label-caps text-on-surface-variant not-italic">JADWIGA NOWAKOWSKA</cite>
+<cite id="testimonial-author" class="font-label-caps text-label-caps text-on-surface-variant not-italic transition-all duration-500">JADWIGA NOWAKOWSKA</cite>
 </div>
 </section>
 <!-- Contact Section -->
@@ -363,6 +363,59 @@
             }
             refreshThemeIcon();
         });
+
+        const testimonialQuote = document.getElementById('testimonial-quote');
+        const testimonialAuthor = document.getElementById('testimonial-author');
+        const testimonialStars = document.getElementById('testimonial-stars');
+
+        const testimonials = [
+            {
+                starsHtml: '<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span>',
+                quote: '"Pełen profesjonalizm i spokój ducha. Elektrycerz uratował moją instalację w środku nocy. To rzemieślnik z prawdziwego zdarzenia."',
+                author: 'JADWIGA NOWAKOWSKA'
+            },
+            {
+                starsHtml: '<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span>',
+                quote: '"Bardzo sprawna realizacja i świetny kontakt od początku do końca. Wszystko zostało wykonane estetycznie, terminowo i zgodnie z ustaleniami. Zdecydowanie polecam."',
+                author: 'MARCIN WIŚNIEWSKI'
+            },
+            {
+                starsHtml: '<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span>',
+                quote: '"Potrzebowałam pilnej naprawy po zwarciu. Elektrycerz przyjechał szybko, zdiagnozował problem i usunął usterkę bez zbędnego przeciągania. Fachowiec godny zaufania."',
+                author: 'ANNA KOWALSKA'
+            },
+            {
+                starsHtml: '<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span>',
+                quote: '"Rzetelna wycena, profesjonalne doradztwo i solidne wykonanie. Widać wieloletnie doświadczenie oraz troskę o bezpieczeństwo klienta. Na pewno skorzystam ponownie."',
+                author: 'KATARZYNA MAJEWSKA'
+            },
+            {
+                starsHtml: '<span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span><span class="material-symbols-outlined text-electric-yellow" style="font-variation-settings: \'FILL\' 1;">star</span>',
+                quote: '"Zleciłem wykonanie nowej instalacji w domu i efekt przeszedł moje oczekiwania. Wszystko działa bez zarzutu, a cała współpraca przebiegła sprawnie i w miłej atmosferze."',
+                author: 'TOMASZ KACZMAREK'
+            }
+        ];
+
+        let currentTestimonial = 0;
+
+        const renderTestimonial = () => {
+            testimonialQuote.classList.add('opacity-0', 'translate-y-2');
+            testimonialAuthor.classList.add('opacity-0', 'translate-y-2');
+
+            setTimeout(() => {
+                const item = testimonials[currentTestimonial];
+                testimonialStars.innerHTML = item.starsHtml;
+                testimonialQuote.textContent = item.quote;
+                testimonialAuthor.textContent = item.author;
+                testimonialQuote.classList.remove('opacity-0', 'translate-y-2');
+                testimonialAuthor.classList.remove('opacity-0', 'translate-y-2');
+            }, 220);
+        };
+
+        setInterval(() => {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            renderTestimonial();
+        }, 8000);
     </script>
 
 
