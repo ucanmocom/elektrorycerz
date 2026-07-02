@@ -111,6 +111,14 @@
         })();
     </script>
 <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        a[href^="#"] {
+            transition: all 0.3s ease;
+        }
+
         .blueprint-grid {
             background-image: linear-gradient(to right, #2E2E2E 1px, transparent 1px),
                               linear-gradient(to bottom, #2E2E2E 1px, transparent 1px);
@@ -207,7 +215,7 @@
 
 </section>
 <!-- Services Section -->
-<section class="py-24 px-margin-mobile blueprint-grid border-y border-graphite-border">
+<section class="py-24 px-margin-mobile blueprint-grid border-y border-graphite-border" id="services">
 <div class="mb-16">
 <h3 class="font-headline-lg text-headline-lg mb-2">ZAKRES DZIAŁAŃ</h3>
 <div class="w-20 h-1 bg-electric-yellow"></div>
@@ -299,7 +307,7 @@
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_repair_service</span>
 <span class="font-label-caps text-[10px]">Start</span>
 </a>
-<a class="flex flex-col items-center justify-center text-on-secondary-container hover:text-electric-yellow active:scale-90 transition-all" href="#">
+<a class="flex flex-col items-center justify-center text-on-secondary-container hover:text-electric-yellow active:scale-90 transition-all" href="#services">
 <span class="material-symbols-outlined">engineering</span>
 <span class="font-label-caps text-[10px]">Usługi</span>
 </a>
